@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="game-container">
+        <header class="game-header">
+            <p class="subtitle">A little friendly competition</p>
+            <h1>Tic Tac Toe<span>.</span></h1>
+            <p class="description">Three in a row. That's all it takes.</p>
+        </header>
+
+        <section class="player-section">
+            <div class="player-input">
+                <label for="player-one">Player 1 <span>(X)</span></label>
+                <input type="text" id="player-one" placeholder="Enter your name" value="Player 1">
+            </div>
+
+            <div class="player-input">
+                <label for="player-two">Player 2 <span>(O)</span></label>
+                <input type="text" id="player-two" placeholder="Enter your name" value="Player 2">
+            </div>
+        </section>
+
+        <section class="game-section">
+            <div class="game-info">
+                <p id="game-status">Enter your names and start playing!</p>
+            </div>
+
+            <div class="gameboard">
+                <button class="cell" data-index="0" aria-label="Top left"></button>
+                <button class="cell" data-index="1" aria-label="Top middle"></button>
+                <button class="cell" data-index="2" aria-label="Top right"></button>
+
+                <button class="cell" data-index="3" aria-label="Middle left"></button>
+                <button class="cell" data-index="4" aria-label="Center"></button>
+                <button class="cell" data-index="5" aria-label="Middle right"></button>
+
+                <button class="cell" data-index="6" aria-label="Bottom left"></button>
+                <button class="cell" data-index="7" aria-label="Bottom middle"></button>
+                <button class="cell" data-index="8" aria-label="Bottom right"></button>
+            </div>
+
+            <button id="start-button">Start Game</button>
+        </section>
+
+        <footer>
+            <p>Made with a little patience and JavaScript.</p>
+        </footer>
+    </main>
+
+</body>
+</html>

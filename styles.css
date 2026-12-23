@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f7f6f2;
+    color: #252525;
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 470px;
+}
+
+.game-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.subtitle {
+    color: #d97745;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.game-header h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.game-header h1 span {
+    color: #d97745;
+}
+
+.description {
+    color: #858585;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.player-section {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.player-input {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.player-input label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.player-input label span {
+    color: #d97745;
+}
+
+.player-input input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5e2db;
+    border-radius: 8px;
+    outline: none;
+    background-color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    color: #252525;
+}
+
+.player-input input:focus {
+    border-color: #d97745;
+}
+
+.game-section {
+    background-color: #ffffff;
+    border: 1px solid #eeece6;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.game-info {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+#game-status {
+    color: #686868;
+    font-size: 14px;
+    font-weight: 500;
+    min-height: 20px;
+}
+
+.gameboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.cell {
+    aspect-ratio: 1 / 1;
+    border: 1px solid #eae7df;
+    border-radius: 10px;
+    background-color: #faf9f6;
+    font-family: 'Outfit', sans-serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #252525;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.cell:hover:enabled {
+    background-color: #f5eee7;
+    border-color: #d97745;
+}
+
+.cell:disabled {
+    cursor: not-allowed;
+}
+
+.cell.x-mark {
+    color: #d97745;
+}
+
+.cell.o-mark {
+    color: #475e80;
+}
+
+#start-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #d97745;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#start-button:hover {
+    background-color: #bd6134;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #a09d96;
+    font-size: 12px;
+}
